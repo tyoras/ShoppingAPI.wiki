@@ -3,7 +3,7 @@
 * git flow release start X.Y.Z
 * git flow release publish X.Y.Z
 * bump version in pom.xml and docker/env.sh then commit
-* git flow release finish X.Y.Z
+* git flow release finish X.Y.Z   
 on master : 
 * git push
 * mvn clean install
