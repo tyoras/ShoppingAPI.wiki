@@ -1,6 +1,9 @@
 ## How to use HTTPS in local development environment
-* Create keystore : $JAVA_HOME/bin/keytool -genkey -alias tomcat -keyalg RSA
-* Change api.scheme=https to the API config file
+* Create keystore : 
+```bash 
+$JAVA_HOME/bin/keytool -genkey -alias tomcat -keyalg RSA 
+```
+* Change `api.scheme=https` in the API config file
 * In server.xml (the one from the servers folder if using eclipse) add :   
 ```xml
 <Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"
