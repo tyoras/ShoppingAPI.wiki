@@ -1,7 +1,7 @@
 ## How to use SSL in local development environment
 * Create keystore : $JAVA_HOME/bin/keytool -genkey -alias tomcat -keyalg RSA
 * Add api.sheme=https to the API config file
-* In server.xml (the one from the servers folder if using eclipse) add : 
+* In server.xml (the one from the servers folder if using eclipse) add :   
 `<Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"
                maxThreads="150" SSLEnabled="true" scheme="https" secure="true"
                keystoreFile="$HOME/.keystore" keystorePass="yourPasswordHere"
