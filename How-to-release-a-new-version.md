@@ -5,7 +5,7 @@
 * bump version in pom.xml and docker/env.sh then commit
 * `git flow release finish X.Y.Z`   
 on master : 
-* `git push`
+* `git push --tags`
 * `mvn clean install`
 * copy war to docker/tomcat/wars/shopping.war
 * `cd docker/tomcat`
