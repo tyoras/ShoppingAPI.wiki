@@ -8,7 +8,4 @@
 * `git checkout master`
 * `git push --tags`
 * `mvn clean install`
-* copy jar to docker/api/jars/shopping.war
-* `cd docker/api`
-* `./build_shopping_api.sh X.Y.Z`
 * `docker push tyoras/shopping_api:X.Y.Z`
